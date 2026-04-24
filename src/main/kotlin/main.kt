@@ -15,7 +15,7 @@ fun main() {
     var difference = 0.00
 
     if (result <= minCommission) {
-        difference = amount - result
+        difference = amount - minCommission
         println("Сумма комисии " + minCommission + " рублей")
         println("Перевод " + difference)
     } else {
